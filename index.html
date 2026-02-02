@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Seatwork 2</title>
+    <style>
+        
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            background: rgb(75, 59, 125);
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+        }
+        
+        
+        h1{
+            background-color: black;
+            border-radius: 10px;
+            border-color: rgb(34, 33, 33);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        h2{
+            border-radius: 15px;
+            color: white ;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            padding: 10px;
+        }
+        
+        form{
+            background: rgb(126, 129, 217);
+            padding: 10px;
+            border-radius: 10px;
+            width: 620px;
+            box-shadow: 0 4px 10px rgba(rgb(88, 51, 135), rgb(49, 42, 109), rgb(34, 23, 54), alpha);
+            align-items: center;
+        }
+            
+
+        .form-control{
+                width: 100px;
+                padding: 10px;
+                margin-bottom: 15px;
+                border-radius: 5px;
+                border: 1px solid rgba(45, 5, 221, 0.741);
+                align-items: center;
+        }
+
+           button{
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            color: rgb(0, 0, 0);
+            background: rgb(0, 0, 0);
+            font-size: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        label {
+            color: aliceblue;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            align-content: center;
+        }
+
+         #result{
+            margin-top: 15px;
+            font-weight: bold;
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+
+    </style>
+</head>
+<body>
+    <h1> Product Locator </h1>
+    <form>
+        <h2>
+            Want to get a new gaming laptop?
+        </h2>
+        <h2> Enter your budget and find out!</h2>
+        <Div class="form-control">
+        <label> Insert budget </label>
+        <input type="number" id="budget" class="form-control">
+        <label> Student discount </label>
+        <input type="number" id="discount" class="form-control">
+        <button id="result" onclick="multiply()"> Finish </button>
+
+
+</div>
+</form>
+
+<script>
+    function multiply(){
+        let budget = document.getElementById("budget").value;
+        let result = Number(budget) * Number(discount);
+        document.getElementById("result").innerHTML = "You are eligble of" + result;
+        
+
+
+
+    }
+</script>
+
+</body>
+</html>
